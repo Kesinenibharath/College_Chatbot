@@ -1,0 +1,38 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files (optional - recommended to exclude large models)
+models/*.gguf
+
+# FAISS vector store (optional)
+data/vectorstore/*.bin
+data/vectorstore/*.pkl
+
+# Chat history (optional/private)
+data/chats/*.json
+
+# Processed files
+data/processed/*
+
+# Logs
+*.log
